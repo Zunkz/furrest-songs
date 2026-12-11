@@ -10,11 +10,6 @@
     "title": "abaddon"
   },
   {
-    "artist": "trndytrndy",
-    "file": "adrift star (call me back).mp3",
-    "title": "trndytrndy - adrift star (call me back) (Official Audio)"
-  },
-  {
     "artist": "bit depth",
     "file": "antler crimes.mp3",
     "title": "antler crimes"
@@ -40,14 +35,9 @@
     "title": "BREADWINNER"
   },
   {
-    "artist": "Betu, Betu, Jorts Removed, NotHungarianDart",
+    "artist": "Betu",
     "file": "Circles.mp3",
     "title": "Circles"
-  },
-  {
-    "artist": "adrian's music archiving account",
-    "file": "Comet Catcher and the Reek Fish.mp3",
-    "title": "Vylet Pony - Comet Catcher and the Reek Fish"
   },
   {
     "artist": "Sylvver, Trey Husk",
@@ -61,13 +51,8 @@
   },
   {
     "artist": "Biscuit, ghostsocial",
-    "file": "FEELGUD! (feat. ghostsocial).mp3",
-    "title": "FEELGUD! (feat. ghostsocial)"
-  },
-  {
-    "artist": "Biscuit, ghostsocial",
     "file": "FEELGUD!.mp3",
-    "title": "FEELGUD! (feat. ghostsocial)"
+    "title": "FEELGUD!"
   },
   {
     "artist": "snuffles",
@@ -101,13 +86,8 @@
   },
   {
     "artist": "flatroom !!, marshall4",
-    "file": "LIVE (I WANNA SEE YOU) [FAVSONG] (feat. marshall4).mp3",
-    "title": "LIVE (I WANNA SEE YOU) [FAVSONG] (feat. marshall4)"
-  },
-  {
-    "artist": "flatroom !!, marshall4",
     "file": "LIVE (I WANNA SEE YOU).mp3",
-    "title": "LIVE (I WANNA SEE YOU) [FAVSONG] (feat. marshall4)"
+    "title": "LIVE (I WANNA SEE YOU)"
   },
   {
     "artist": "Muffin Fox",
@@ -120,7 +100,7 @@
     "title": "need"
   },
   {
-    "artist": "alottadogs, a lotta dogs",
+    "artist": "alottadogs",
     "file": "OFF.mp3",
     "title": "OFF"
   },
@@ -130,9 +110,9 @@
     "title": "Party Favor"
   },
   {
-    "artist": "fearozzles, Johnny Staxx, Silverluv, bobowakeup, Bryn",
+    "artist": "fearozzles, Bryn",
     "file": "PARTY LIKE THIS (feat. Bryn).mp3",
-    "title": "PARTY LIKE THIS (feat. Bryn)"
+    "title": "PARTY LIKE THIS"
   },
   {
     "artist": "fearozzles, Johnny Staxx, Silverluv, bobowakeup, Bryn",
@@ -141,21 +121,21 @@
   },
   {
     "artist": "The Fencesitters",
-    "file": "Picture Day.mp3",
-    "title": "The Fencesitters - Picture Day (Official Audio)"
+    "file": "The Fencesitters - Picture Day (Official Audio).mp3",
+    "title": "Picture Day"
   },
   {
-    "artist": "fearozzles, nujioh",
+    "artist": "fearozzles",
     "file": "Popstar.mp3",
     "title": "Popstar"
   },
   {
-    "artist": "GABUISLOST, Gabriel Rapoza",
+    "artist": "GABUISLOST",
     "file": "PUNCTURE WOUND.mp3",
     "title": "PUNCTURE WOUND"
   },
   {
-    "artist": "alottadogs, r u s s e l b u c k, Franco Vizcaya, Victor Gonzalez, Bryce Hawle, Franco Vizcaya, Franco Vizcaya",
+    "artist": "alottadogs, r u s s e l b u c k",
     "file": "RUDOLPH REINDEER BOY.mp3",
     "title": "RUDOLPH REINDEER BOY"
   },
@@ -170,11 +150,6 @@
     "title": "tell u sum"
   },
   {
-    "artist": "The Fencesitters",
-    "file": "The Fencesitters - Picture Day (Official Audio).mp3",
-    "title": "The Fencesitters - Picture Day (Official Audio)"
-  },
-  {
     "artist": "sharkbarksss",
     "file": "the rack.mp3",
     "title": "the rack"
@@ -182,7 +157,7 @@
   {
     "artist": "trndytrndy",
     "file": "trndytrndy - adrift star (call me back) (Official Audio).mp3",
-    "title": "trndytrndy - adrift star (call me back) (Official Audio)"
+    "title": "adrift star"
   },
   {
     "artist": "Kiosrel",
@@ -190,9 +165,9 @@
     "title": "Una vez"
   },
   {
-    "artist": "adrian's music archiving account",
+    "artist": "Vylet Pony",
     "file": "Vylet Pony - Comet Catcher and the Reek Fish.mp3",
-    "title": "Vylet Pony - Comet Catcher and the Reek Fish"
+    "title": "Comet Catcher and the Reek Fish"
   },
   {
     "artist": "wisp",
